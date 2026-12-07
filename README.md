@@ -19,3 +19,7 @@ Computer Science graduate and web developer from Bangladesh. I build practical w
 - Portfolio: https://mdsaifullislam.github.io/saifulislam-portfolio/
 - LinkedIn: https://www.linkedin.com/in/saifull03/
 - Email: mdsaifulislam22203@gmail.com
+
+## Tech I work with
+
+JavaScript / TypeScript · React · Next.js · Node.js · PHP / Laravel · MySQL · PostgreSQL (Supabase) · TiDB · HTML / CSS · Git & GitHub
